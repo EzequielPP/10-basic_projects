@@ -1,0 +1,17 @@
+[
+    {
+        "id": 1,
+        "nombre": "Cepillarme el pelo",
+        "estado": "pendiente"
+    },
+    {
+        "id": 2,
+        "nombre": "Ir al gym",
+        "estado": "pendiente"
+    },
+    {
+        "id": 6,
+        "nombre": "Almorzar en escandinavia",
+        "estado": "pendiente"
+    }
+]

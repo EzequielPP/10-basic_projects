@@ -1,0 +1,37 @@
+[
+    {
+        "id": 1,
+        "description": "Platano Verde",
+        "category": "comida",
+        "amount": 476,
+        "date": "16/09/2026"
+    },
+    {
+        "id": 2,
+        "description": "huevo",
+        "category": "comida",
+        "amount": 567,
+        "date": "18/02/2026"
+    },
+    {
+        "id": 3,
+        "description": "bus",
+        "category": "transporte",
+        "amount": 75,
+        "date": "26/03/2026"
+    },
+    {
+        "id": 4,
+        "description": "Avion Jet",
+        "category": "transporte",
+        "amount": 7500,
+        "date": "28/01/2026"
+    },
+    {
+        "id": 5,
+        "description": "Hospital",
+        "category": "medicina",
+        "amount": 1234,
+        "date": "15/07/2026"
+    }
+]
